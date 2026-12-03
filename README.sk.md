@@ -30,4 +30,6 @@ Toto nie je obchod. Nevyberie ti zajtrajší titul.
 
 **[Stiahnuť CoreBooks](https://github.com/stanochillart/CoreBooks/releases/download/v1.1/CoreBooks-1.1.apk)**
 
+Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

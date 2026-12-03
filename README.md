@@ -30,4 +30,6 @@ This is not a shop. It will not choose tomorrow's title.
 
 **[Download CoreBooks](https://github.com/stanochillart/CoreBooks/releases/download/v1.1/CoreBooks-1.1.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
